@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Educazione Civica </title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 30px; }
+        h1, h2 { color: #FF00FF; }
+        .english { font-style: italic; color: #444; background: #f0f0f0; padding: 10px; }
+        .box { background: #e7f7ff; padding: 10px; border-left: 4px solid #FF00FF; }
+    </style>
+</head>
+<body>
+
+<h1>Educazione Civica: L'Amante & Frattarelli</h1>
+
+<h2>1. Agenda 2030</h2>
+<ul>
+    <li>17 obiettivi ONU per sostenibilità e innovazione.</li>
+    <li>Ruolo centrale della tecnologia:
+        <ul>
+            <li>Istruzione digitale</li>
+            <li>Città intelligenti</li>
+            <li>Monitoraggio ambientale</li>
+        </ul>
+    </li>
+</ul>
+
+<div class="english">
+    <h3>Small English Section</h3>
+    <p>
+    Goal 16 is also part of the 2030 agenda, is focuses on making institutions accountable and trasparent.Another of the main themes is to fight corruption.To achieve Goal 16 internetional cooperation is necessary . When countries work togheter to fight crime and violence , so to have world become safer and happy for everyone.
+ 
+    </p>
+</div>
+
+<h2>2. Dati e GDPR</h2>
+<ul>
+    <li>Dati necessari per:
+        <ul>
+            <li>Trasporti intelligenti</li>
+            <li>Energie rinnovabili</li>
+            <li>Qualità dell’aria</li>
+            <li>Prevenzione sanitaria</li>
+        </ul>
+    </li>
+    <li>Principi GDPR:
+        <ul>
+            <li>Trasparenza</li>
+            <li>Consenso informato</li>
+            <li>Sicurezza dei sistemi</li>
+            <li>Tutela della privacy nelle smart cities</li>
+        </ul>
+    </li>
+</ul>
+
+<div class="box">
+    <strong>Esempio:</strong> sensori cittadini ? traffico e inquinamento (Ob. 11).  
+    Se registrano movimenti personali ? si applica il GDPR.
+</div>
+
+<h2>3. Modelli Esponenziali</h2>
+<ul>
+    <li>Formula base: <strong>y = N(t)=N_{0}*a<sup>kx</sup></strong></li>
+    <li>Utilizzi:
+        <ul>
+            <li>Risorse naturali</li>
+            <li>Crescita dati digitali</li>
+            <li>Diffusione inquinamento</li>
+            <li>Riduzione emissioni</li>
+        </ul>
+    </li>
+    <li>Logaritmi ? calcolo dei tempi per raggiungere gli obiettivi.</li>
+</ul>
+
+<div class="box">
+    <p><strong>Esempi:</strong></p>
+    <p>1. Crescita dati: +25% annuo ? necessità di regolamentazione (GDPR).</p>
+    <p>2. Emissioni: riduzione 10%/anno ? 100 · 0.9<sup>10</sup> ˜ 34,8.</p>
+</div>
+
+<h2>4. Sintesi Finale</h2>
+<ul>
+    <li>Agenda 2030 ? obiettivi sostenibili.</li>
+    <li>GDPR ? tutela dei diritti digitali.</li>
+    <li>Matematica ? strumenti per misurare progressi reali.</li>
+    <li>Insieme formano una visione integrata per una società digitale e responsabile.</li>
+</ul>
+
+</body>
+</html>
